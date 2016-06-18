@@ -124,8 +124,8 @@ Actor类会不断执行findEnemy()函数。对于英雄，遍历MonsterManager�
 开发历程
 Using:
 Windows 8.1/10
-Microsoft Visual Studio
-Cocos2d-x 3.11
+Microsoft Visual Studio 2015
+Cocos2d-x 3.10
 CocoStudio
 Github
 
