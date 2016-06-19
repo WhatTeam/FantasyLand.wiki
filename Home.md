@@ -119,6 +119,15 @@ Actor类会不断执行findEnemy()函数。对于英雄，遍历MonsterManager�
 当场上产生怒气值改变、血量改变或特殊攻击等事件时，调用MessageDispatchCenter::dispatchMessage
 (enum MessageType messageType, Actor* param)传递相关参数。相关参数被传至UILayer，刷新血槽和怒气槽。
 
+ 6. 场景
+  - 加载场景  
+    载入游戏所需的资源，并进入主菜单
+  - 主菜单
+  - 英雄选择场景  
+    换英雄的装备，并选择英雄，开始游戏
+  - 战斗场景
+    创建相机，加载3D地图，ui层，并驱动游戏主逻辑
+
 ## 开发历程  
 Using:  
 Windows 8.1/10  
